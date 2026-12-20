@@ -1,0 +1,6 @@
+{
+  "name": "Gorilla Studio — Multi-Agent AI Workspace",
+  "description": "Interactive multi-agent AI workspace platform with a live 16-bit pixel-art gorilla mascot stage, automatic chroma-key sprite slicer, custom Gemini-generated pixel studios, and bilingual RTL/LTR chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
